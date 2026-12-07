@@ -10,8 +10,11 @@ Inspired by great [Browserosaurus](https://github.com/will-stone/browserosaurus)
 
 ```bash
 brew tap AlexStrNik/Browserino
+brew trust --cask AlexStrNik/Browserino/browserino
 brew install browserino --no-quarantine
 ```
+
+Homebrew requires explicit trust for third-party packages. Trust only the cask you intend to install; see [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust).
 
 Or download Browserino from the [releases page](https://github.com/AlexStrNik/Browserino/releases).
 
